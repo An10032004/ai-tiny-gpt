@@ -1,0 +1,5 @@
+Java là ngôn ngữ lập trình hướng đối tượng.
+
+Java được phát triển bởi Sun Microsystems.
+
+Java chạy trên JVM.

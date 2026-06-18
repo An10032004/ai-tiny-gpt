@@ -1,0 +1,5 @@
+Angular là framework frontend.
+
+Angular được phát triển bởi Google.
+
+Angular sử dụng TypeScript.

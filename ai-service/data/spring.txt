@@ -1,0 +1,5 @@
+Spring Boot là framework Java.
+
+Spring Boot hỗ trợ Dependency Injection.
+
+Spring Boot giúp xây dựng REST API nhanh chóng.
